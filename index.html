@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Estudio Ghibli</title>
+    <link rel="icon" type="image/png" href="img/logo.jpg">
+</head>
+
+<body>
+    <div class="fixed-top">
+        <div class="text-bg-dark p-3">
+            <h2>Películas del Estudio Ghibli</h2>
+            <img src="img/header.png" alt="Logo de la página">
+            <div class="mb-3">
+                <input type="text" class="form-control w-25 d-inline" id="textoBusqueda" placeholder="...">
+                <button type="button" class="btn btn-primary" id="botonBuscar">Buscar</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sección de películas favoritas -->
+    <div class="seccion-favoritas bg-subtle border-bottom border-warning pb-4">
+        <h3 class="pt-4 fav">Mis películas favoritas</h3>
+        <section id="peliculasFav">
+            <div id="favVacia" class="card border-warning" style="width: 20rem;">
+                <div class="card-body">
+                    <p class="card-text text-muted">Aún no has añadido ninguna. </p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Sección principal de todas las películas -->
+    <div class="bg-light border-bottom pb-4">
+        <h3 class="pt-4">Todas las películas</h3>
+        <section id="peliculasGH"></section>
+    </div>
+
+    <footer>
+        <div class="text-bg-dark p-3"></div>
+    </footer>
+
+    <script src="peliculas.js"></script>
+</body>
+
+</html>

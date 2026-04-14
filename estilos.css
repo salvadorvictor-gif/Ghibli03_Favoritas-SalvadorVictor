@@ -1,0 +1,112 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+
+body {
+    text-align: center;
+    font: 500;
+}
+
+
+.card {
+    margin: 1em auto;
+}
+
+.list-group-item {
+    margin-top: 1px;
+    font-size: 0.8em;
+}
+
+section {
+    margin-top: 5.6em;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+
+}
+
+.text-bg-dark {
+    display: flex;
+    font-size: 2rem;
+    font-family: "Plus Jakarta Sans", sans-serif;
+
+}
+
+.text-bg-dark img {
+    align-items: right;
+    width: 1em;
+    height: 1.1em;
+    margin-top: 7px;
+    margin-left: 20px;
+}
+
+.text-bg-dark h2 {
+
+    margin-top: 5px;
+}
+
+footer {
+
+    margin-top: 3em;
+}
+
+.list-group {
+    display: flex;
+}
+
+li {
+    display: flex;
+}
+
+.puntuacion {
+    font-style: italic;
+}
+
+
+.mb-3 {
+    display: flex;
+    margin-left: auto;
+    width: 8em;
+}
+
+.form-control {
+
+    padding: 0.2em;
+    margin-left: 1em;
+    margin-right: 0.1em;
+}
+
+.btn-primary {
+    width: auto;
+    margin-left: 1em;
+    margin-right: 1em;
+}
+
+.display-6 {
+    margin: 3em;
+}
+
+.mb-3 input {
+    /*He necesitado ayuda de la IA para hacer esto ya que bootstrap interferia y no podia cambiar el tamaño */
+    width: 8em !important;
+    flex: 0 0 auto;
+}
+
+.pt-4{
+    text-align: center;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 2em;
+    margin-bottom: 30px;
+}
+
+.fav{
+    margin-top: 3em !important;
+    margin-bottom: 10px;
+}
+
+.peliculasFav{
+    margin-top: 10em;
+}
+
+.text-muted{
+    text-align: center;
+}
